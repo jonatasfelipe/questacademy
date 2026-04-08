@@ -1,0 +1,21 @@
+# ============================================================
+# ARQUIVO: .htaccess
+# Descrição: Configurações do Apache para o projeto
+# ============================================================
+
+# Define a página inicial padrão
+DirectoryIndex index.php
+
+# Habilita a reescrita de URLs (opcional, para URLs amigáveis)
+# Options -Indexes
+
+# Segurança: não exibe listagem de diretórios
+Options -Indexes
+
+# Cabeçalhos de segurança básicos
+<IfModule mod_headers.c>
+    # Previne clickjacking
+    Header always set X-Frame-Options "SAMEORIGIN"
+    # Previne MIME type sniffing
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>
