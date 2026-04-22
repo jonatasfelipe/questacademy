@@ -1,3 +1,9 @@
+<?php
+// ============================================================
+// ARQUIVO: includes/rodape.php
+// Descrição: Rodapé HTML reutilizável em todas as páginas
+// ============================================================
+?>
     <!-- ===== RODAPÉ ===== -->
     <footer style="
         text-align: center;
@@ -13,7 +19,6 @@
     </footer>
 
     <!-- Script principal de interações -->
-    <script src="assets/js/script.js"></script>
-    </body>
-
-    </html>
+    <script src="/assets/js/script.js"></script>
+</body>
+</html>

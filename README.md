@@ -70,8 +70,8 @@ rpg-educacional/
 
 | Tipo       | E-mail                    | Senha         |
 |------------|---------------------------|---------------|
-| Professor  | professor@escola.com      | professor123  |
-| Aluno      | aluno@escola.com          | aluno123      |
+| Professor  | professor@escola.com      | 123456  |
+| Aluno      | aluno@escola.com          | 123456      |
 
 > ⚠️ **Em produção**, altere estas senhas e remova os dados de demo do banco.
 
